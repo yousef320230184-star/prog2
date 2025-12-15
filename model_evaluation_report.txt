@@ -1,0 +1,36 @@
+CNN + LSTM AUTOENCODER - INTRUSION DETECTION SYSTEM
+================================================================================
+
+MODEL ARCHITECTURE
+--------------------------------------------------------------------------------
+Sequence Length: 10
+Number of Features: 46
+Total Parameters: 1,379,246
+
+TRAINING DETAILS
+--------------------------------------------------------------------------------
+Training Samples (Normal): 5,095
+Validation Samples (Normal): 1,698
+Test Samples: 5,154
+Epochs Trained: 100
+
+ANOMALY DETECTION
+--------------------------------------------------------------------------------
+Threshold (95th percentile): 0.506152
+
+PERFORMANCE METRICS (TEST SET)
+--------------------------------------------------------------------------------
+Accuracy:  0.5627 (56.27%)
+Precision: 0.9324
+Recall:    0.3750
+F1-Score:  0.5349
+ROC-AUC:   0.8548
+
+CONFUSION MATRIX
+--------------------------------------------------------------------------------
+True Negatives:  1,604
+False Positives: 94
+False Negatives: 2,160
+True Positives:  1,296
+
+================================================================================

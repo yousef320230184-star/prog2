@@ -1,0 +1,12 @@
+UNSW-NB15 Preprocessing Summary
+================================================================================
+
+total_flows: 257,673
+total_sequences: 25,767
+sequence_length: 10
+num_features: 46
+train_sequences: 15,459
+val_sequences: 5,154
+test_sequences: 5,154
+normal_sequences: 8,491
+attack_sequences: 17,276
